@@ -1,0 +1,4 @@
+# 标记为本地模型包，供入口脚本稳定导入 MoCo。
+from . import MoCo
+
+__all__ = ["MoCo"]
